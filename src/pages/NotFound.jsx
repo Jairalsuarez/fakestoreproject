@@ -1,17 +1,24 @@
+import { Link } from "react-router-dom";
+
 function NotFound() {
   return (
-    <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-8 lg:py-10 flex items-center justify-center min-h-screen">
-      <div className="rounded-[2rem] border border-stone-200 bg-white px-6 py-12 text-center shadow-sm">
-        <h1 className="text-5xl font-black text-stone-900 mb-2">404</h1>
-        <p className="text-xl text-stone-600 mb-6">Página no encontrada</p>
-        <a
-          href="/"
-          className="inline-block rounded-2xl bg-stone-900 px-6 py-3 text-sm font-semibold text-white hover:bg-stone-800 transition-colors"
-        >
-          Volver al inicio
-        </a>
-      </div>
-    </div>
+    <section className="rounded-[32px] border border-slate-200 bg-white p-10 text-center shadow-sm">
+      <p className="text-sm font-semibold tracking-[0.2em] text-slate-500 uppercase">
+        404
+      </p>
+      <h1 className="mt-3 text-3xl font-bold text-slate-950">
+        Esta página no existe
+      </h1>
+      <p className="mt-3 text-slate-600">
+        Vuelve al catálogo para seguir explorando la tienda.
+      </p>
+      <Link
+        to="/"
+        className="mt-6 inline-flex rounded-full bg-slate-950 px-5 py-3 text-sm font-semibold text-white"
+      >
+        Ir al Home
+      </Link>
+    </section>
   );
 }
 
